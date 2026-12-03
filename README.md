@@ -104,8 +104,8 @@ I am a **Senior Mobile Application Engineer** specializing in **Flutter, Dart, C
 ### GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=MIshaqButt&show_icons=true&theme=tokyonight&bg_color=080B11&title_color=00D2FF&icon_color=00D2FF&text_color=E2E8F0&border_color=1E293B&hide_border=false" alt="M Ishaq Butt GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MIshaqButt&layout=compact&theme=tokyonight&bg_color=080B11&title_color=00D2FF&text_color=E2E8F0&border_color=1E293B&hide_border=false" alt="Top Languages" />
+  <img height="170em" src="https://mishaqbutt-portfolio.vercel.app/api/github-card?type=stats&username=MIshaqButt" alt="M Ishaq Butt GitHub Stats" />
+  <img height="170em" src="https://mishaqbutt-portfolio.vercel.app/api/github-card?type=langs&username=MIshaqButt" alt="Top Languages" />
 </div>
 
 <div align="center">
