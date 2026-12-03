@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B11,50:0284C7,100:00D2FF&height=210&section=header&text=M%20Ishaq%20Butt&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Mobile%20Application%20Engineer%20(Flutter)%20%7C%2039%2B%20Live%20Store%20Apps&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="M Ishaq Butt Banner" />
+  <img src="./assets/banner.png" width="100%" alt="Muhammad Ishaq Butt — Senior Mobile Application Engineer (Flutter)" />
+  <br /><br />
 
   <p align="center">
     <a href="https://mishaqbutt-portfolio.vercel.app">
